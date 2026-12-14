@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chenxi Chance | Beauty, Personal Care, Bags & Packaging Sourcing from China</title>
+<meta name="description" content="Chenxi Chance finds and manages suppliers for brands, traders and e-commerce sellers: supplier sourcing, sampling, factory audits, quality inspection and order follow-up across beauty, personal care, bags, packaging and more.">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<style>
+  :root {
+    --ink: #14231f;
+    --ink-soft: #4a5b56;
+    --brand: #0f5c4c;
+    --brand-dark: #0a3f35;
+    --accent: #d99a4e;
+    --paper: #fbf9f5;
+    --line: #e4ddd2;
+    --white: #fff;
+    --radius: 14px;
+    --max: 1120px;
+    --shadow: 0 10px 30px rgba(20, 35, 31, .08);
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  ul, ol { list-style: none; padding: 0; }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  section { padding: 88px 0; }
+  .eyebrow { color: var(--brand); font-weight: 600; letter-spacing: .12em; font-size: 13px; text-transform: uppercase; }
+  h1 { font-size: clamp(34px, 5vw, 58px); line-height: 1.12; letter-spacing: -.02em; }
+  h2 { font-size: clamp(26px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -.01em; margin: 8px 0 16px; }
+  h3 { font-size: 19px; margin-bottom: 8px; }
+  .lead { color: var(--ink-soft); font-size: 18px; max-width: 640px; }
+  .center { text-align: center; }
+  .center .lead { margin: 0 auto; }
+
+  .btn {
+    display: inline-block; padding: 13px 26px; border-radius: 999px;
+    background: var(--brand); color: var(--white); font-weight: 600; font-size: 15px;
+    border: 1px solid var(--brand); cursor: pointer; font-family: inherit;
+    transition: transform .15s, background .15s, border-color .15s;
+  }
+  .btn:hover { background: var(--brand-dark); border-color: var(--brand-dark); transform: translateY(-1px); }
+  .btn.ghost { background: transparent; color: var(--brand); }
+  .btn.ghost:hover { background: var(--brand); color: var(--white); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(251, 249, 245, .85); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; position: relative; }
+  .logo { display: flex; align-items: center; }
+  .logo img { display: block; height: 36px; width: auto; }
+  .nav ul { display: flex; gap: 30px; font-size: 15px; font-weight: 500; }
+  .nav ul a { color: var(--ink-soft); transition: color .15s; }
+  .nav ul a:hover { color: var(--brand); }
+  .nav-toggle { display: none; background: none; border: 0; font-size: 24px; color: var(--ink); cursor: pointer; line-height: 1; }
+
+  /* Hero */
+  .hero { padding: 96px 0 72px; position: relative; overflow: hidden; }
+  .hero::after {
+    content: ""; position: absolute; right: -120px; top: -120px; width: 480px; height: 480px;
+    border-radius: 50%; background: radial-gradient(circle, rgba(217,154,78,.22), transparent 65%); pointer-events: none;
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: center; position: relative; }
+  .hero p.lead { margin: 20px 0 32px; }
+  .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+  .hero-stats div { border-left: 3px solid var(--accent); padding-left: 14px; }
+  .hero-stats b { display: block; font-size: 30px; color: var(--brand); line-height: 1.2; white-space: nowrap; }
+  .hero-stats small { color: var(--ink-soft); font-size: 13px; }
+  .hero-card {
+    background: var(--brand-dark); color: var(--white); border-radius: var(--radius); padding: 30px;
+    box-shadow: var(--shadow);
+  }
+  .hero-card h3 { color: var(--accent); font-size: 14px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 18px; }
+  .hero-card li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: 15px; }
+  .hero-card li:last-child { border: 0; }
+  .hero-card li em { font-style: normal; color: #b9d3cb; text-align: right; white-space: nowrap; }
+
+  /* Cards */
+  .alt { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .grid { display: grid; gap: 22px; margin-top: 44px; }
+  .grid.services { grid-template-columns: repeat(3, 1fr); }
+  .card {
+    background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; transition: transform .2s, box-shadow .2s;
+  }
+  #categories .card:not(.more) { background: var(--paper); }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .ico {
+    width: 46px; height: 46px; padding: 11px; box-sizing: border-box; border-radius: 12px;
+    background: rgba(15,92,76,.1); color: var(--brand); display: block; margin-bottom: 16px;
+    fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .card p { color: var(--ink-soft); font-size: 15px; }
+  .card .tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--brand); background: rgba(15,92,76,.08); padding: 2px 10px; border-radius: 999px; margin: 10px 6px 0 0; }
+
+  /* Categories: uniform 4 x 2 grid; each card has a photo band that fades into the text area */
+  .cats { grid-template-columns: repeat(4, 1fr); }
+  .cat { --img: none; padding: 0 26px 26px; overflow: hidden; }
+  .cat::before {
+    content: ""; display: block; height: 150px; margin: 0 -26px;
+    background:
+      linear-gradient(180deg, rgba(251,249,245,0) 0%, rgba(251,249,245,.25) 58%, rgba(251,249,245,.88) 86%, var(--paper) 100%),
+      var(--img) center / cover no-repeat;
+  }
+  .cat h3 { font-size: 20px; white-space: nowrap; margin: -26px 0 12px; }
+  .cat.beauty { --img: url("images/beauty.jpg"); }
+  .cat.personal-care { --img: url("images/personal-care.jpg"); }
+  .cat.bags-luggage { --img: url("images/bags-luggage.jpg"); }
+  .cat.packaging { --img: url("images/packaging.jpg"); }
+  .cat.home-living { --img: url("images/home-living.jpg"); }
+  .cat.accessories { --img: url("images/accessories.jpg"); }
+  .cat.baby-pet { --img: url("images/baby-pet.jpg"); }
+  .cat li { color: var(--ink-soft); font-size: 14px; padding: 3px 0; }
+  .cat li::before { content: "·"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+  .cat.beauty li::before { color: #b9556d; }
+  .cat.more {
+    display: grid; place-items: center; text-align: center; padding: 26px;
+    background: radial-gradient(circle at 50% 20%, rgba(217,154,78,.28), transparent 62%), var(--brand-dark);
+    border: 0; color: var(--white);
+  }
+  .cat.more h3 { white-space: normal; color: var(--white); }
+  .cat.more p { color: #cfe0db; margin-bottom: 16px; }
+  .cat.more .btn { background: var(--accent); border-color: var(--accent); color: var(--ink); padding: 12px 18px; font-size: 14px; }
+  .cat.more .btn:hover { background: #e7ad68; border-color: #e7ad68; }
+
+  /* Process */
+  .steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-top: 44px; counter-reset: s; }
+  .steps li { position: relative; padding: 22px 16px 16px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+  .steps li::before {
+    counter-increment: s; content: counter(s, decimal-leading-zero);
+    position: absolute; top: -16px; left: 16px; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--accent); color: var(--ink); font-weight: 700; font-size: 13px;
+    display: grid; place-items: center;
+  }
+  .steps h3 { font-size: 16px; margin-top: 8px; }
+  .steps p { font-size: 13px; color: var(--ink-soft); }
+
+  /* Why */
+  .why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 44px; }
+  .why div { border-top: 3px solid var(--brand); padding-top: 18px; }
+  .why b { font-size: 17px; display: block; margin-bottom: 6px; }
+  .why p { color: var(--ink-soft); font-size: 15px; }
+
+  /* Contact */
+  .contact { background: var(--brand-dark); color: var(--white); }
+  .contact .eyebrow { color: var(--accent); }
+  .contact .lead { color: #cfe0db; }
+  .contact-grid { margin-top: 40px; }
+  .contact-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+  .contact-list li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .contact-list b { min-width: 110px; color: var(--accent); font-weight: 600; }
+  .contact-list a:hover { text-decoration: underline; }
+  .contact-cta { margin-top: 32px; }
+
+  footer { padding: 28px 0; font-size: 13px; background: #082f27; color: #9fbab2; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  @media (max-width: 960px) {
+    .grid.services { grid-template-columns: repeat(2, 1fr); }
+    .cats { grid-template-columns: repeat(2, 1fr); }
+    .steps { grid-template-columns: repeat(3, 1fr); row-gap: 32px; }
+    .cat::before { height: 180px; }
+    .why { grid-template-columns: repeat(2, 1fr); }
+    .hero-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    section { padding: 64px 0; }
+    .hero { padding: 64px 0 56px; }
+    .nav-toggle { display: block; }
+    .nav ul {
+      display: none; position: absolute; left: 0; right: 0; top: 68px; flex-direction: column; gap: 0;
+      background: var(--paper); border-bottom: 1px solid var(--line);
+    }
+    .nav ul.open { display: flex; }
+    .nav ul li { border-top: 1px solid var(--line); }
+    .nav ul a { display: block; padding: 14px 24px; }
+    .grid.services, .cats, .steps, .why, .contact-list { grid-template-columns: 1fr; }
+    .cat::before { height: 190px; }
+  }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5 21 21"/></symbol>
+  <symbol id="i-sample" viewBox="0 0 24 24"><path d="M15 5l4 4L8 20l-5 1 1-5z"/><path d="M13.5 6.5l4 4"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M5 21V9l5 3.5V9l5 3.5V4h5v17"/><path d="M3 21h18M16.5 8h2M16.5 12h2M8.5 17h1.5M13 17h1.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M18 9h1.5a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H19v3l-3.5-2.5"/></symbol>
+  <symbol id="i-inspect" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 13.5l2 2 4-4.5"/></symbol>
+  <symbol id="i-ship" viewBox="0 0 24 24"><path d="M7 8h10v7H7zM12 8v7M7 11.5h10"/><path d="M3.5 15h17l-1.6 4.5H5.1z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><img src="images/logo.png" alt="Chenxi Chance" width="256" height="75"></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <ul id="navMenu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#categories">Products</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">China sourcing agent</div>
+        <h1>Reliable suppliers, from first sample to final shipment.</h1>
+        <p class="lead">We help brands, importers and e-commerce sellers find and manage manufacturers in China across beauty, personal care, bags, packaging and many more categories. Share your requirements, and we handle the sourcing, negotiation, inspection and follow-up.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#contact">Request a Free Quote</a>
+          <a class="btn ghost" href="#categories">Browse Categories</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>300+</b><small>Vetted suppliers</small></div>
+          <div><b>8</b><small>Product categories</small></div>
+          <div><b>15 days</b><small>Average sampling time</small></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>What we solve for you</h3>
+        <ul>
+          <li>Can't find the right factory <em>Precise sourcing</em></li>
+          <li>Uneven supplier quality <em>Factory audits</em></li>
+          <li>Slow sample iterations <em>Dedicated follow-up</em></li>
+          <li>Inconsistent bulk quality <em>Pre-shipment inspection</em></li>
+          <li>Language and time-zone gaps <em>Local team</em></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="alt" id="services">
+    <div class="wrap">
+      <div class="center reveal">
+        <div class="eyebrow">Services</div>
+        <h2>What we offer</h2>
+        <p class="lead">From briefing to delivery, a dedicated specialist owns every step.</p>
+      </div>
+      <div class="grid services">
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+          <h3>Supplier Sourcing</h3>
+          <p>We shortlist 3–5 factories that match your product specs, target price and MOQ, and send you a comparison report.</p>
+          <span class="tag">Direct from industrial clusters</span><span class="tag">Multi-supplier quotes</span>
+        </div>
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-sample"/></svg>
+          <h3>Sampling & Custom Development</h3>
+          <p>We coordinate formulas, materials, construction and packaging with the factory, track sample progress and ship samples to your door.</p>
+          <span class="tag">OEM / ODM</span><span class="tag">Private label</span>
+        </div>
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-factory"/></svg>
+          <h3>Factory Audits</h3>
+          <p>On-site checks of production capacity, quality systems and certifications, with a written audit report to reduce risk.</p>
+          <span class="tag">ISO / GMP</span><span class="tag">BSCI / SEDEX</span>
+        </div>
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+          <h3>Negotiation & Order Management</h3>
+          <p>We negotiate prices and payment terms, review contracts, monitor production schedules and keep you updated.</p>
+          <span class="tag">Contract review</span><span class="tag">Progress reports</span>
+        </div>
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-inspect"/></svg>
+          <h3>Quality Inspection</h3>
+          <p>During-production and pre-shipment inspections under international AQL sampling standards, with photo reports. Failed goods don't ship.</p>
+          <span class="tag">AQL sampling</span><span class="tag">Inspection report</span>
+        </div>
+        <div class="card reveal">
+          <svg class="ico" aria-hidden="true"><use href="#i-ship"/></svg>
+          <h3>Logistics & Export Follow-up</h3>
+          <p>We arrange trucking, customs clearance and sea or air freight, consolidate several suppliers into one container and track your cargo to delivery.</p>
+          <span class="tag">Consolidation</span><span class="tag">Customs & export docs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="center reveal">
+        <div class="eyebrow">Categories</div>
+        <h2>Products we can source</h2>
+        <p class="lead">A broad category range. These are the most common requests; ask us about anything else.</p>
+      </div>
+      <div class="grid cats">
+        <div class="card cat beauty reveal">
+          <h3>Beauty</h3>
+          <ul>
+            <li>Color cosmetics: lipstick, foundation, eyeshadow, mascara</li>
+            <li>Skincare: serums, creams, masks, sunscreen</li>
+            <li>Tools: brushes, sponges, mirrors</li>
+          </ul>
+        </div>
+        <div class="card cat personal-care reveal">
+          <h3>Personal Care</h3>
+          <ul>
+            <li>Body care: body wash, lotion, hand cream</li>
+            <li>Hair care: shampoo, conditioner, hair masks</li>
+            <li>Oral care: toothpaste, toothbrushes, mouthwash</li>
+            <li>Fragrance: perfumes, diffusers, solid scents</li>
+          </ul>
+        </div>
+        <div class="card cat bags-luggage reveal">
+          <h3>Bags & Luggage</h3>
+          <ul>
+            <li>Handbags, shoulder bags, crossbody bags, wallets</li>
+            <li>Backpacks, laptop bags, travel packs</li>
+            <li>Suitcases, cabin trolleys, cosmetic bags</li>
+            <li>Leather, PU, nylon, canvas and more</li>
+          </ul>
+        </div>
+        <div class="card cat packaging reveal">
+          <h3>Packaging</h3>
+          <ul>
+            <li>Folding cartons, gift boxes, paper bags, labels</li>
+            <li>Glass bottles, plastic bottles, tubes, droppers</li>
+            <li>Pumps, sprayers, caps and closures</li>
+            <li>Eco-friendly and biodegradable materials</li>
+          </ul>
+        </div>
+        <div class="card cat home-living reveal">
+          <h3>Home & Living</h3>
+          <ul>
+            <li>Storage, kitchenware, tableware</li>
+            <li>Home textiles: bedding, towels, shower curtains</li>
+            <li>Small appliances and lighting</li>
+          </ul>
+        </div>
+        <div class="card cat accessories reveal">
+          <h3>Accessories</h3>
+          <ul>
+            <li>Jewelry: earrings, necklaces, bracelets, hair accessories</li>
+            <li>Sunglasses, watches, scarves, hats</li>
+            <li>Phone cases and tech accessories</li>
+          </ul>
+        </div>
+        <div class="card cat baby-pet reveal">
+          <h3>Baby & Pet</h3>
+          <ul>
+            <li>Baby bottles, tableware, toiletries</li>
+            <li>Toys and children's stationery</li>
+            <li>Pet beds, toys, leashes</li>
+          </ul>
+        </div>
+        <div class="card cat more reveal">
+          <div>
+            <h3>Don't see your category?</h3>
+            <p>Tell us what you need and we'll find a factory that makes it.</p>
+            <a class="btn" href="#contact">Ask about another product</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="process">
+    <div class="wrap">
+      <div class="center reveal">
+        <div class="eyebrow">Process</div>
+        <h2>How it works</h2>
+        <p class="lead">A transparent process with a clear deliverable at every stage.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><h3>Briefing</h3><p>We confirm specs, materials, target price, MOQ and certification requirements.</p></li>
+        <li><h3>Supplier shortlist</h3><p>We screen candidate factories, verify credentials and send recommendations.</p></li>
+        <li><h3>Quotes & samples</h3><p>We collect competing quotes, arrange samples and courier them to you.</p></li>
+        <li><h3>Audit & contract</h3><p>We audit the factory, confirm quality and capacity, then finalize the contract.</p></li>
+        <li><h3>Production</h3><p>We track the schedule and run during-production quality checks.</p></li>
+        <li><h3>Shipping</h3><p>We inspect before shipment and arrange consolidation, customs and freight.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="center reveal">
+        <div class="eyebrow">Why us</div>
+        <h2>Why choose Chenxi</h2>
+      </div>
+      <div class="why reveal">
+        <div><b>Industrial cluster access</b><p>Our team works on the ground in China's main manufacturing hubs and knows each factory's strengths and real pricing, cutting out middle layers.</p></div>
+        <div><b>Dedicated account manager</b><p>One sourcing specialist per project, speaking directly with factories in Chinese and reporting to you in plain English.</p></div>
+        <div><b>Quality guaranteed</b><p>Three checkpoints: factory audit, during-production check and pre-shipment inspection under international AQL standards.</p></div>
+        <div><b>Transparent pricing</b><p>A flat service fee or commission per project, with itemized quotes and no hidden costs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="center reveal">
+        <div class="eyebrow">Contact</div>
+        <h2>Let's find your supplier</h2>
+        <p class="lead">Tell us about the product you're looking for. We reply within one business day.</p>
+      </div>
+      <div class="contact-grid">
+        <ul class="contact-list reveal">
+          <li><b>Name</b><span>Cloris Wang</span></li>
+          <li><b>Tel</b><a href="tel:+8613066175983">+86 13066175983</a></li>
+          <li><b>Email</b><a href="mailto:trade01@chenxibeauty.com">trade01@chenxibeauty.com</a></li>
+          <li><b>WhatsApp</b><a href="https://wa.me/8613711994543">+86 13711994543</a></li>
+          <li><b>Company</b><span>Dongguan Chenxi Business Co.,Ltd</span></li>
+          <li><b>Hours</b><span>Mon–Fri, 9:00–18:00 (GMT+8)</span></li>
+        </ul>
+        <div class="contact-cta reveal">
+          <a class="btn" href="mailto:trade01@chenxibeauty.com">Email us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Chenxi Chance. All rights reserved.</span>
+    <span>Supplier sourcing · Sampling · Quality inspection · Order follow-up</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  const toggle = document.getElementById('navToggle');
+  const menu = document.getElementById('navMenu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.addEventListener('click', e => {
+    if (e.target.tagName === 'A') { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }
+  });
+
+  // Scroll reveal
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    items.forEach(el => io.observe(el));
+  } else {
+    items.forEach(el => el.classList.add('in'));
+  }
+
+</script>
+</body>
+</html>
